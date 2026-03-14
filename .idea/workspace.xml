@@ -1,0 +1,178 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="43d58279-0824-4d3d-ab08-19a547dd5556" name="更改" comment="">
+      <change afterPath="$PROJECT_DIR$/../Dlib_face_recognition/.idea/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Dlib_face_recognition/.idea/Dlib_face_recognition.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Dlib_face_recognition/.idea/inspectionProfiles/Project_Default.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Dlib_face_recognition/.idea/inspectionProfiles/profiles_settings.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Dlib_face_recognition/.idea/misc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Dlib_face_recognition/.idea/modules.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Dlib_face_recognition/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Dlib_face_recognition/face_attendance/core/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Dlib_face_recognition/face_attendance/core/admin.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Dlib_face_recognition/face_attendance/core/apps.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Dlib_face_recognition/face_attendance/core/management/commands/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Dlib_face_recognition/face_attendance/core/management/commands/import_face_data.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Dlib_face_recognition/face_attendance/core/migrations/0001_initial.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Dlib_face_recognition/face_attendance/core/migrations/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Dlib_face_recognition/face_attendance/core/models.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Dlib_face_recognition/face_attendance/core/tests.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Dlib_face_recognition/face_attendance/core/urls.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Dlib_face_recognition/face_attendance/core/utils/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Dlib_face_recognition/face_attendance/core/utils/face_reco.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Dlib_face_recognition/face_attendance/core/views.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Dlib_face_recognition/face_attendance/face_attendance/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Dlib_face_recognition/face_attendance/face_attendance/asgi.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Dlib_face_recognition/face_attendance/face_attendance/settings.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Dlib_face_recognition/face_attendance/face_attendance/urls.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Dlib_face_recognition/face_attendance/face_attendance/wsgi.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Dlib_face_recognition/face_attendance/manage.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Dlib_face_recognition/face_attendance/static/data_dlib/dlib_face_recognition_resnet_model_v1.dat" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Dlib_face_recognition/face_attendance/static/data_dlib/shape_predictor_68_face_landmarks.dat" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Dlib_face_recognition/face_attendance/static/data_faces_from_camera/person_伍蝶/img_face_1.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Dlib_face_recognition/face_attendance/static/data_faces_from_camera/person_伍蝶/img_face_2.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Dlib_face_recognition/face_attendance/static/data_faces_from_camera/person_伍蝶/img_face_3.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Dlib_face_recognition/face_attendance/static/data_faces_from_camera/person_伍蝶/img_face_4.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Dlib_face_recognition/face_attendance/static/data_faces_from_camera/person_伍蝶/img_face_5.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Dlib_face_recognition/face_attendance/static/data_faces_from_camera/person_刘英/img_face_1.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Dlib_face_recognition/face_attendance/static/data_faces_from_camera/person_刘英/img_face_2.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Dlib_face_recognition/face_attendance/static/data_faces_from_camera/person_刘英/img_face_4.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Dlib_face_recognition/face_attendance/static/data_faces_from_camera/person_刘英/img_face_5.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Dlib_face_recognition/face_attendance/static/data_faces_from_camera/person_刘英/img_face_6.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Dlib_face_recognition/face_attendance/static/data_faces_from_camera/person_刘英/img_face_7.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Dlib_face_recognition/face_attendance/static/data_faces_from_camera/person_李慧茹/img_face_1.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Dlib_face_recognition/face_attendance/static/data_faces_from_camera/person_李慧茹/img_face_2.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Dlib_face_recognition/face_attendance/static/data_faces_from_camera/person_李慧茹/img_face_3.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Dlib_face_recognition/face_attendance/static/data_faces_from_camera/person_杨梦云/img_face_1.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Dlib_face_recognition/face_attendance/static/data_faces_from_camera/person_杨梦云/img_face_2.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Dlib_face_recognition/face_attendance/static/data_faces_from_camera/person_杨梦云/img_face_3.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Dlib_face_recognition/face_attendance/static/data_faces_from_camera/person_杨梦云/img_face_4.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Dlib_face_recognition/face_attendance/static/data_faces_from_camera/person_杨梦云/img_face_5.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Dlib_face_recognition/face_attendance/static/data_faces_from_camera/person_杨梦云/img_face_6.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Dlib_face_recognition/face_attendance/static/data_faces_from_camera/person_白敬亭/374b7f184d052e166222a48918f84be0.jpeg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Dlib_face_recognition/face_attendance/static/data_faces_from_camera/person_白敬亭/656c09aea4e90e6a97e8df195d1aeeb0.jpeg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Dlib_face_recognition/face_attendance/static/data_faces_from_camera/person_白敬亭/82af2ff069a21cfb8d1f5f60ddd45e91.jpeg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Dlib_face_recognition/face_attendance/static/data_faces_from_camera/person_白敬亭/88c0867a92fe39db762d00a0e21ede71.jpeg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Dlib_face_recognition/face_attendance/static/data_faces_from_camera/person_白敬亭/89baf3bad736b83e54438105b285095d.jpeg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Dlib_face_recognition/face_attendance/static/data_faces_from_camera/person_白敬亭/ad0d3423f1ecc3d23a0f312e86eb0769.jpeg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Dlib_face_recognition/face_attendance/static/data_faces_from_camera/person_白敬亭/fc0d036390d9e88826805c1dadfa5e15.jpeg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Dlib_face_recognition/face_attendance/static/data_faces_from_camera/person_邓博文/img_face_1.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Dlib_face_recognition/face_attendance/static/data_faces_from_camera/person_邓博文/img_face_2.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Dlib_face_recognition/face_attendance/static/data_faces_from_camera/person_邓博文/img_face_3.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Dlib_face_recognition/face_attendance/static/data_faces_from_camera/person_邓博文/img_face_4.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Dlib_face_recognition/face_attendance/static/features_all.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Dlib_face_recognition_from_camera" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/FastAPIProject.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/MarsCodeWorkspaceAppSettings.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/Project_Default.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/profiles_settings.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/main.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/test_main.http" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../bienet-master/bienet-master/.idea/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../bienet-master/bienet-master/.idea/bienet-master.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../bienet-master/bienet-master/.idea/inspectionProfiles/Project_Default.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../bienet-master/bienet-master/.idea/inspectionProfiles/profiles_settings.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../bienet-master/bienet-master/.idea/misc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../bienet-master/bienet-master/.idea/modules.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../bienet-master/bienet-master/.idea/vcs.xml" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="FastAPI main" />
+        <option value="FastAPI test_main" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+    <option name="ROOT_SYNC" value="SYNC" />
+  </component>
+  <component name="ProjectColorInfo"><![CDATA[{
+  "associatedIndex": 2
+}]]></component>
+  <component name="ProjectId" id="3AvAmAiuO80JqZwnbcrB53CZtbI" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultAutoModeForALLUsers.v1": "true",
+    "com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1": "true",
+    "git-widget-placeholder": "master",
+    "junie.onboarding.icon.badge.shown": "true",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "to.speed.mode.migration.done": "true",
+    "vue.rearranger.settings.migration": "true"
+  }
+}]]></component>
+  <component name="RunManager">
+    <configuration name="FastAPIProject" type="Python.FastAPI">
+      <option name="file" value="$PROJECT_DIR$/main.py" />
+      <module name="FastAPIProject" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="" />
+      <option name="IS_MODULE_SDK" value="false" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <EXTENSION ID="PythonCoverageRunConfigurationExtension" runner="coverage.py" />
+      <option name="launchJavascriptDebuger" value="false" />
+      <method v="2" />
+    </configuration>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-js-predefined-d6986cc7102b-09060db00ec0-JavaScript-PY-251.26927.90" />
+        <option value="bundled-python-sdk-41e8cd69c857-64d779b69b7a-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-251.26927.90" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="默认任务">
+      <changelist id="43d58279-0824-4d3d-ab08-19a547dd5556" name="更改" comment="" />
+      <created>1773462827252</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1773462827252</updated>
+      <workItem from="1773462828311" duration="773000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="TAB_STATES">
+      <map>
+        <entry key="MAIN">
+          <value>
+            <State />
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+</project>
